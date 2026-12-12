@@ -1,0 +1,9 @@
+[Event "FCAS host pixel replay"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Stockfish 19"]
+[Black "Stockfish 19 (UCI Elo 1320)"]
+[Result "1-0"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 Bc5 5. O-O O-O 6. c3 Be7 7. Re1 Re8 8. a4 h6 9. Qb3 Rf8 10. a5 b6 11. axb6 Rb8 12. bxc7 Qxc7 13. Qa2 a5 14. Nbd2 Bc5 15. Nf1 Ng4 16. Re2 Nf6 17. Be3 d6 18. Bxc5 Nd7 19. Ba3 Rb3 20. Bxb3 Nf6 21. Bd1 a4 22. b3 Qd7 23. Ne1 axb3 24. Bxb3 Qe8 25. Re3 Nd8 26. Bxd6 Ng4 27. Rg3 Nxf2 28. Qxf2 Qc6 29. Bxe5 g6 30. Bf6 Qb6 31. Rxg6+ Kh7 32. Rg7+ Kh8 33. Rg5+ Kh7 34. Rg7+ Kh8 35. Qxb6 Be6 36. Rxf7+ Kg8 37. Rxf8+ Kxf8 38. Bxe6 Nc6 39. Ra8+ Nd8 40. Qxd8# 1-0

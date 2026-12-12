@@ -1,0 +1,8 @@
+The Polyglot hash seeds in polyglot-keys.txt are the standard Polyglot constants, as used in A.C.A.S.:
+https://github.com/Psyyke/A.C.A.S/blob/95c0d0014d6ca1bfcd17ffee37dc9d5e902ec764/app/assets/js/misc/PolyglotBook.js
+
+The .epd interpretation follows the bm / pm / pv priority of A.C.A.S. EpdBook.js.
+License: ACAS-COPYING.txt.
+
+Opening names and ECO codes in openings.tsv are an index derived from the same A.C.A.S. revision's pgn.json:
+https://github.com/Psyyke/A.C.A.S/blob/95c0d0014d6ca1bfcd17ffee37dc9d5e902ec764/app/assets/openings/pgn.json

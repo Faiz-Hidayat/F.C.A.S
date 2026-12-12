@@ -1,0 +1,10 @@
+The Maia 3 and Fusion workers, network, ONNX WASM runtime, Chess.js and Stockfish 18 Lite assets are from the GPLv3 A.C.A.S. tree at:
+https://github.com/Psyyke/A.C.A.S/tree/95c0d0014d6ca1bfcd17ffee37dc9d5e902ec764
+
+Upstream files are under app/. F.C.A.S. adds index.html and engine-host.js for its local Android UCI host.
+The Fusion policy and Stockfish adapter use an Android UCI transport for the bundled native Stockfish 19 executable. The Android host gives the local Maia policy a bounded grace period after the Stockfish movetime budget. The Maia 3 policy uses the same packaged network through the Android ONNX Runtime 1.22.0 Java API and MaiaInference.kt. Its UCI adapter also drains cancelled searches before sending the next position.
+Maia 3 upstream: https://github.com/CSSLab/maia3
+Stockfish 18 Lite wasm source: https://github.com/nmrugg/stockfish.js
+Stockfish engine core: https://github.com/official-stockfish/Stockfish/tree/sf_18
+ONNX Runtime: https://github.com/microsoft/onnxruntime
+Chess.js: https://github.com/jhlywa/chess.js

@@ -1,0 +1,10 @@
+F.C.A.S. packages Stockfish 19 under the GNU GPL version 3. The Android ARM64 executable is shipped as libfcas_stockfish.so. The license is in Stockfish-COPYING.txt.
+
+Exact upstream tag and source release:
+https://github.com/official-stockfish/Stockfish/tree/sf_19
+https://github.com/official-stockfish/Stockfish/releases/download/sf_19/stockfish-android-arm64-universal.tar.gz
+
+NNUE weights:
+https://tests.stockfishchess.org/api/nn/nn-1a298aa575a0.nnue
+
+Build recipe: tools/fetch-stockfish.py in the F.C.A.S. source package. It uses Android NDK r28c, an assembler object to embed the released NNUE weights, and links with 16 KiB ELF page alignment. The recipe verifies the release archive and NNUE weights by SHA-256.

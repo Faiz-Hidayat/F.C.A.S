@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="id.fcas.qa.oracle">
+    <application android:label="FCAS QA Oracle" android:hasCode="true" />
+    <instrumentation android:name=".Oracle" android:targetPackage="__FCAS_TARGET__" android:functionalTest="true" />
+    <instrumentation android:name=".EngineOracle" android:targetPackage="__FCAS_TARGET__" android:functionalTest="true" />
+</manifest>

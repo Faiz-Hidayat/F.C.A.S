@@ -1,0 +1,17 @@
+{
+  "useManager": false,
+  "debuggable": false,
+  "sigBypassLevel": 2,
+  "appComponentFactory": "androidx.core.app.CoreComponentFactory",
+  "injectDex": false,
+  "addedPermissions": [],
+  "injectDocumentsProvider": false,
+  "lspConfig": {
+    "API_CODE": 102,
+    "VERSION_CODE": 487,
+    "VERSION_NAME": "1.2",
+    "CORE_VERSION_CODE": 7306,
+    "CORE_VERSION_NAME": "canary-3106",
+    "CORE_VERSION_HASH": "e00c5c5038bbcc14e0b382ab893301d6993e6989"
+  }
+}

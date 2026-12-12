@@ -1,0 +1,105 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+    id 'org.jetbrains.kotlin.plugin.compose'
+}
+
+def maiaFp32 = providers.environmentVariable('FCAS_MAIA_FP32').orNull == '1'
+def maiaAsset = 'acas-engines/app/assets/engines/Maia3/model/maia3_simplified.onnx'
+def maiaFp32Assets = layout.buildDirectory.dir('generated/maia-fp32-assets')
+
+android {
+    namespace 'id.fcas.android'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'id.fcas.android'
+        minSdk 34
+        targetSdk 35
+        versionCode 16
+        versionName '0.5.11'
+        buildConfigField 'boolean', 'MAIA_FP32', 'false'
+        resValue 'string', 'app_name', 'F.C.A.S'
+        ndk { abiFilters 'arm64-v8a' }
+    }
+
+    signingConfigs {
+        debug {
+            def previewKey = providers.environmentVariable('FCAS_DEBUG_KEYSTORE').orNull
+            if (previewKey != null) storeFile = file(previewKey)
+        }
+    }
+
+    buildTypes {
+        debug {
+            buildConfigField 'boolean', 'MAIA_FP32', maiaFp32.toString()
+            def parallelPreview = providers.environmentVariable('FCAS_PARALLEL_PREVIEW').orNull == '1'
+            def isolatedPreview = providers.environmentVariable('FCAS_ISOLATED_PREVIEW').orNull == '1'
+            if (isolatedPreview) {
+                applicationIdSuffix '.preview.optimized'
+                resValue 'string', 'app_name', "F.C.A.S Preview ${defaultConfig.versionName}"
+            } else {
+                applicationIdSuffix (parallelPreview ? '.preview.next' : '.preview')
+                resValue 'string', 'app_name', parallelPreview ? 'F.C.A.S Preview Baru' : 'F.C.A.S Preview'
+            }
+        }
+    }
+
+    buildFeatures {
+        compose true
+        buildConfig true
+    }
+    if (maiaFp32) sourceSets.debug.assets.srcDir(maiaFp32Assets)
+    androidResources { noCompress += 'onnx' }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    kotlinOptions { jvmTarget = '17' }
+
+    packaging {
+        jniLibs {
+            // Extract the executable to Android's read-only app installation directory.
+            useLegacyPackaging = true
+            keepDebugSymbols += ['**/libfcas_stockfish.so']
+        }
+    }
+}
+
+if (maiaFp32) {
+    def output = maiaFp32Assets.map { it.file(maiaAsset) }
+    def conversion = tasks.register('prepareMaiaFp32', Exec) {
+        def script = rootProject.file('tools/prepare-maia-fp32.py')
+        def original = file("src/main/assets/$maiaAsset")
+        inputs.files(script, original)
+        outputs.file(output)
+        commandLine providers.environmentVariable('FCAS_PYTHON').getOrElse('python3'),
+            script.absolutePath, original.absolutePath, output.get().asFile.absolutePath
+    }
+    tasks.matching { it.name == 'mergeDebugAssets' }.configureEach { dependsOn conversion }
+}
+
+dependencies {
+    implementation platform('androidx.compose:compose-bom:2025.05.01')
+    implementation 'androidx.activity:activity-compose:1.10.1'
+    implementation 'androidx.compose.foundation:foundation'
+    implementation 'androidx.compose.material3:material3'
+    implementation 'androidx.lifecycle:lifecycle-runtime-compose:2.8.7'
+    implementation 'com.github.bhlangonijr:chesslib:1.3.6'
+    implementation 'cz.adaptech.tesseract4android:tesseract4android:4.9.0'
+    implementation 'com.microsoft.onnxruntime:onnxruntime-android:1.22.0'
+    testImplementation 'junit:junit:4.13.2'
+}
+
+tasks.named('preBuild').configure {
+    doFirst {
+        if (!file('src/main/jniLibs/arm64-v8a/libfcas_stockfish.so').exists()) {
+            throw new GradleException('Run python3 tools/fetch-stockfish.py --ndk /path/to/ndk from the project root.')
+        }
+        if (!file('src/main/jniLibs/arm64-v8a/libfcas_policy.so').exists()) {
+            throw new GradleException('Run python3 tools/build-policy.py --ndk /path/to/ndk from the project root.')
+        }
+    }
+}

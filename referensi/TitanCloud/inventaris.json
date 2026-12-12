@@ -1,0 +1,195 @@
+{
+  "input": {
+    "name": "titancloud-64bit.apk",
+    "bytes": 282318105,
+    "sha256": "d1d29a5aea9a98d78e731eb5330571c10fd1ff3693aede6f7528ed5da6cfa180"
+  },
+  "source_entries": 9331,
+  "host_entries": 9333,
+  "unchanged_excluded": 9320,
+  "only_in_host_excluded": 11,
+  "outer_added": 9,
+  "outer_changed": 2,
+  "module_entries": 29,
+  "module_sha256": "2c1450dbddcbf9b5790739abdfd85af2f5d60b68f0c6c54e44fb77cc9f7cd3be",
+  "config_removed_keys": [
+    "originalSignature"
+  ],
+  "lspatch_version": {
+    "API_CODE": 102,
+    "VERSION_CODE": 487,
+    "VERSION_NAME": "1.2",
+    "CORE_VERSION_CODE": 7306,
+    "CORE_VERSION_NAME": "canary-3106",
+    "CORE_VERSION_HASH": "e00c5c5038bbcc14e0b382ab893301d6993e6989"
+  },
+  "unique_native_titan_libraries": 1,
+  "dex_counts": {
+    "outer": {
+      "classes": 1128,
+      "lsposed_namespace": 17
+    },
+    "loader": {
+      "classes": 2602,
+      "lsposed_namespace": 58
+    },
+    "module": {
+      "classes": 657,
+      "lsposed_namespace": 0
+    }
+  },
+  "files": {
+    "arsip/isi-modul/AndroidManifest.xml": {
+      "bytes": 1920,
+      "sha256": "1f8b27175b240de5ac19136342cafa791bae1281b51c76f1d7bea2ab1a18f2b5"
+    },
+    "arsip/isi-modul/META-INF/com/android/build/gradle/app-metadata.properties": {
+      "bytes": 56,
+      "sha256": "e0e76ef9a6cec1466447556017e1cd1e512b791c23a13c4b5c5fc5ef7e3ffb3a"
+    },
+    "arsip/isi-modul/assets/fonts/jetbrains_mono.ttf": {
+      "bytes": 300144,
+      "sha256": "3cfafa86e28b87184d592fef82846e8c10cb48653c62efcda34f082da225ec34"
+    },
+    "arsip/isi-modul/assets/fonts/orbitron.ttf": {
+      "bytes": 38576,
+      "sha256": "f42db2dd16e642258e35782916eceb1dcdbea06fb958d77ad71dc5963587e8fd"
+    },
+    "arsip/isi-modul/assets/icons/aeterna.png": {
+      "bytes": 7696,
+      "sha256": "e2206f3c8502f9c079014aacb7cd5e8652e0b52085d8d17244514c41557ef1cb"
+    },
+    "arsip/isi-modul/assets/icons/assist.png": {
+      "bytes": 10778,
+      "sha256": "746c36bbec20e617ccc02df70350ba7923732a4bfbf7a21be0d85bd256a0e55e"
+    },
+    "arsip/isi-modul/assets/icons/atlas.png": {
+      "bytes": 25273,
+      "sha256": "8e7aa23e545812d5c97e97fa56e6c88fe8b1e3453ee8ccbb094f26ceccdbc94d"
+    },
+    "arsip/isi-modul/assets/icons/background_scrim.png": {
+      "bytes": 253939,
+      "sha256": "0d75310f31d2426c8a3edff949b34d564ce0745f78ad90e4ae49f49536dc0685"
+    },
+    "arsip/isi-modul/assets/icons/engine.png": {
+      "bytes": 12096,
+      "sha256": "118e21a68c5f39b5f080eb4b7873a2c5bfcd4cc8bc3ea15fd5bb3a35554a052c"
+    },
+    "arsip/isi-modul/assets/icons/fiture.png": {
+      "bytes": 20932,
+      "sha256": "b38b9a39acab94134bcb6702629db4ddfaee1cba2a6ee0e26b5b5f4d8e9b89ad"
+    },
+    "arsip/isi-modul/assets/icons/marvin.png": {
+      "bytes": 16917,
+      "sha256": "e2d86bf9017f8f0f354ec94ad2230c45a598b3485b829e815cd9349dbc048add"
+    },
+    "arsip/isi-modul/assets/icons/mimic.png": {
+      "bytes": 26978,
+      "sha256": "bc71bf22e815fcb067c15b4059df1f10a40072b1884dac02141c81569245d5cb"
+    },
+    "arsip/isi-modul/assets/icons/stream.png": {
+      "bytes": 17674,
+      "sha256": "5a166eeaf6c1d79cc62319f05623d209effaaccfe52275d07718280cb4d24d5a"
+    },
+    "arsip/isi-modul/assets/icons/vippass.png": {
+      "bytes": 17218,
+      "sha256": "9c7d88555fc010b68f5cab82332bd58ced06bd9cffc30fbe2be67ebaa7fc0fca"
+    },
+    "arsip/isi-modul/assets/xposed_init": {
+      "bytes": 28,
+      "sha256": "48ac452df48b28cc0f5a22155738d8f9495ba89a58a50594252600a58fbf154c"
+    },
+    "arsip/isi-modul/classes.dex": {
+      "bytes": 1204860,
+      "sha256": "12c3a72203180af66f9c5a8640ef6cf7ec89b471b980a05882d7c36427c44341"
+    },
+    "arsip/isi-modul/eco.pgn": {
+      "bytes": 358880,
+      "sha256": "b3fca140bb13597da1ca04883146c72f56775f19736a43c6a63975a974377ae3"
+    },
+    "arsip/isi-modul/kotlin/annotation/annotation.kotlin_builtins": {
+      "bytes": 928,
+      "sha256": "e5eeca63f4c5635660d306577a4e30926833513cb47e20ecea9ae6bbc3125995"
+    },
+    "arsip/isi-modul/kotlin/collections/collections.kotlin_builtins": {
+      "bytes": 3685,
+      "sha256": "539b85c2403f6ef0638161ad99df7b11256412e9411335ed2ea3931a3efd7c76"
+    },
+    "arsip/isi-modul/kotlin/coroutines/coroutines.kotlin_builtins": {
+      "bytes": 200,
+      "sha256": "59a6d632b8a9f5dba26f2a689c3865e195351df7c3c08aa1669fe0df9f9eb883"
+    },
+    "arsip/isi-modul/kotlin/internal/internal.kotlin_builtins": {
+      "bytes": 646,
+      "sha256": "c76b70a3db1eccbe42ea91a53667d7661edfc615409d3d6e574b5843b1e2a05e"
+    },
+    "arsip/isi-modul/kotlin/kotlin.kotlin_builtins": {
+      "bytes": 18640,
+      "sha256": "7f25e682d9f83277112b3db9adfc1d577dc1d01cbf076477f416180f6794533c"
+    },
+    "arsip/isi-modul/kotlin/ranges/ranges.kotlin_builtins": {
+      "bytes": 3399,
+      "sha256": "2b8775e1aabd4a95dbfc4cd9c0cc9ff03058202dfd9cd7ee5875ba3e9720f228"
+    },
+    "arsip/isi-modul/kotlin/reflect/reflect.kotlin_builtins": {
+      "bytes": 2396,
+      "sha256": "6a8605ce63a38974ac595536c75b385e4e62ca2f61d755fecb53fccd83847af7"
+    },
+    "arsip/isi-modul/kotlin-tooling-metadata.json": {
+      "bytes": 623,
+      "sha256": "d4b4da60c770f3e070c1e3c5f06f5d3998e3121cdae48b0fc914a204fb6462b7"
+    },
+    "arsip/isi-modul/lib/arm64-v8a/libtitan_sf.so": {
+      "bytes": 4815960,
+      "sha256": "a4a4902c05398709d83ed934179e3dcb5de94a0e7b4e5bbc9082f76d272967c2"
+    },
+    "arsip/isi-modul/okhttp3/internal/publicsuffix/NOTICE": {
+      "bytes": 218,
+      "sha256": "8a9c58fbded5ea3474315e4a9824ca8b1486098a1a03e897e0b19419d5e1876a"
+    },
+    "arsip/isi-modul/okhttp3/internal/publicsuffix/publicsuffixes.gz": {
+      "bytes": 41394,
+      "sha256": "9af43e9995ec749e7a30eec4e5a87770d7e2027847084a07cca82060eff0c791"
+    },
+    "arsip/isi-modul/resources.arsc": {
+      "bytes": 576,
+      "sha256": "4c2c4f134b99a3ff6ffb322db9bc0b6abde870aa4d913cf917196dd763053172"
+    },
+    "arsip/paket/assets/lspatch/config.filtered.json": {
+      "bytes": 457,
+      "sha256": "3a60c698f4b30a57e893a918829284f14fbd10df0f2bef62bd6b88359f446c39"
+    },
+    "arsip/paket/assets/lspatch/loader.dex": {
+      "bytes": 4364324,
+      "sha256": "216c3239d4cac5e303be07d933d1d2831c5ec24f8975fd29f169bb1b2596073b"
+    },
+    "arsip/paket/assets/lspatch/modules/com.spike.unsecure.apk": {
+      "bytes": 6143528,
+      "sha256": "2c1450dbddcbf9b5790739abdfd85af2f5d60b68f0c6c54e44fb77cc9f7cd3be"
+    },
+    "arsip/paket/assets/lspatch/so/arm64-v8a/liblspatch.so": {
+      "bytes": 1029136,
+      "sha256": "dec308c80aa22f6001e4798bb7507055ef955181c52a82771bc02c77140753d8"
+    },
+    "arsip/paket/assets/lspatch/so/armeabi-v7a/liblspatch.so": {
+      "bytes": 694900,
+      "sha256": "31ab6eaa734cc19ab51a1cfa5ed63e1423212f6a9febefef7239bf64e3c84816"
+    },
+    "arsip/paket/assets/lspatch/so/x86/liblspatch.so": {
+      "bytes": 1095324,
+      "sha256": "f4a7c7d03d8cc81227bdb494895ea06bad91fdb6fa955dec0fc2283a8ea20806"
+    },
+    "arsip/paket/assets/lspatch/so/x86_64/liblspatch.so": {
+      "bytes": 1070120,
+      "sha256": "95b6a398366b13f1c4af18f75d46d4ddc18d98f12e32eac15f589065afd1690d"
+    },
+    "arsip/paket/classes.dex": {
+      "bytes": 2658548,
+      "sha256": "18d0766cbf790acd2f74a1e76bb92a3c65143e0f476d75749893e2e876709339"
+    },
+    "arsip/paket/lib/arm64-v8a/libtitan_sf.so": {
+      "bytes": 4815960,
+      "sha256": "a4a4902c05398709d83ed934179e3dcb5de94a0e7b4e5bbc9082f76d272967c2"
+    }
+  }
+}

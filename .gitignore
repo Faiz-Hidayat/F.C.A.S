@@ -1,0 +1,22 @@
+# Hasil build, setelan per perangkat, dan kunci lokal
+.gradle/
+/FCAS/**/build/
+**/local.properties
+/FCAS/**/jniLibs/
+.idea/
+*.iml
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+*.env
+.env.*
+__pycache__/
+*.pyc
+.DS_Store
+/lab/
+/out/
+/titancloud-64bit.apk
+**/origin.apk
+/FCAS-*.zip

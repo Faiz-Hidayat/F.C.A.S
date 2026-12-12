@@ -1,0 +1,11 @@
+PASS active native RunOptions can be terminated and released
+PASS maia: e7e5 from Black, c1g5 after both castles
+PASS maia: native cancellation and reuse
+PASS fusion: e7e5 from Black, c2c3 after both castles
+PASS fusion: Maia deadline and subsequent search in the same session
+PASS fusion: native cancellation and reuse
+PASS maia: e7e5 from Black, c1g5 after both castles
+PASS maia: native cancellation and reuse
+PASS fusion: e7e5 from Black, c2c3 after both castles
+PASS fusion: Maia deadline and subsequent search in the same session
+PASS fusion: native cancellation and reuse

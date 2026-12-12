@@ -1,0 +1,10 @@
+# Pertahankan byte snapshot lintas sistem operasi untuk verifikasi SHA-256
+* -text
+*.onnx binary
+*.apk binary
+*.dex binary
+*.so binary
+*.png binary
+*.wasm binary
+*.jar binary
+*.ttf binary
